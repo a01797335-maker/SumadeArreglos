@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SumadeArreglos.vcxproj" Id="e88243c1-31ca-4ce2-bba7-9b599dbd9fbf" />
+</Solution>
